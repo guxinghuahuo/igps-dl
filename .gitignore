@@ -1,0 +1,13 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# env & local
+.env
+.env.local
+*.sqlite
+
+# Playwright artifacts
+playwright/.cache/
+downloads/
